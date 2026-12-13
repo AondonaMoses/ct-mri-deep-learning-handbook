@@ -46,7 +46,7 @@ All figures are generated from code in this repository (`scripts/make_figures.py
 ## Quick start
 
 ```bash
-git clone <this-repository-url>
+git clone https://github.com/AondonaMoses/ct-mri-deep-learning-handbook.git
 cd ct-mri-deep-learning-handbook
 python -m venv .venv && source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
