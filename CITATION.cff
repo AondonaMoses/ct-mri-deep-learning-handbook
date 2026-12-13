@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this handbook, please cite it as below."
+title: "CT and MRI for Deep Learning: a handbook for non-clinicians"
+authors:
+  - family-names: Iorumbur
+    given-names: Aondona Moses
+version: 1.0.0
+date-released: 2026-12-08
+license: MIT
